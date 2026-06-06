@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Touch Me</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 100px;
+            background-color: #f5f5f5;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        button {
+            padding: 12px 24px;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            background-color: #ff6b6b;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #ff4d4d;
+        }
+
+        #roast {
+            display: none;
+            margin-top: 25px;
+            font-size: 22px;
+            color: #d63031;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Hey there! Ready for a surprise?</h1>
+
+    <button onclick="showRoast()">Touch Me</button>
+
+    <div id="roast">
+        😂fuck you bitch rupali darling mara chusta la ga mhu ma
+    </div>
+
+    <script>
+        function showRoast() {
+            document.getElementById("roast").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
